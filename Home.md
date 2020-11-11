@@ -5,4 +5,4 @@ In this section, I tried to list some problems you may run into and explained ho
 * [`Error: read ECONNRESET`](https://github.com/brainhack-proceedings/template/wiki/ECONNRESET) 
   
 
-Would you like to contribute? See this [list]() of improvements. 
+Would you like to contribute? See this [list](https://github.com/brainhack-proceedings/template/wiki/Contribute) of improvements. 
