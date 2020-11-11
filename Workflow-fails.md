@@ -1,6 +1,6 @@
 ## What to do when an action run fails? 
 
-1. **Check which `job` has failed by visiting the `Actions` tab of your repository and clicking the latest workflow run.**
+**Check which `job` has failed by visiting the `Actions` tab of your repository and clicking the latest workflow run.**
  
 There are 3 jobs running for the `Report` workflow: 
 
