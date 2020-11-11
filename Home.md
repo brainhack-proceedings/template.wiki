@@ -1,14 +1,9 @@
 In this section, I tried to list some problems you may run into and explained how to deal with them. 
 
 * [If you cannot push a commit to the `remote` from your `local`](https://github.com/brainhack-proceedings/template/wiki/Can't-push-a-commit)
-* [What to do when a workflow run fails?]() 
+* [What to do when a workflow run fails?](https://github.com/brainhack-proceedings/template/wiki/Workflow-fails)
+* [`Error: read ECONNRESET`]() 
   
-
-## `Error: read ECONNRESET` 
-
-This is a rare error, and it has nothing to do with you! If you see this in a workflow run, it means that the workflow worker reserved for your tasks has a temporary communication problem and failed running your task. 
-
-At the actions tab, select the workflow that failed and re-run all the jobs by clicking the button on the upper-right.  
 
 ## Would you like to contribute? 
 
